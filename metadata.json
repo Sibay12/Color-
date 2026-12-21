@@ -1,0 +1,6 @@
+{
+  "name": "ChromaTrade",
+  "description": "Real-time colour trading platform with Telegram bot integration, automatic QR deposits, and manual admin UPI withdrawal approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

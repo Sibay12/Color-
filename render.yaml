@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: chromatrade-telegram-app
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npx tsx server.ts
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_URL
+        sync: false
+      - key: KEEP_ALIVE
+        value: "true"
+      - key: PING_INTERVAL_MIN
+        value: "5"
+      - key: TAKNAPAY_BASE_URL
+        value: https://taknapay.in
+      - key: TAKNAPAY_API_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_ADMIN_CHAT_ID
+        sync: false
+      - key: TELEGRAM_WEBHOOK_SECRET
+        generateValue: true
+      - key: ADMIN_PASSCODE
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
