@@ -1,0 +1,41 @@
+2026-12-21T15:20:38.288783852Z ==> Cloning from https://github.com/Sibay12/Color-
+2026-12-21T15:20:38.803980829Z ==> Checking out commit 8f0d0dae8f7804490f07ba4fb5f5a6eb83c723a1 in branch main
+2026-12-21T15:20:40.25016034Z ==> Using Node.js version 24.24.0 (default)
+2026-12-21T15:20:40.250164967Z ==> Docs on specifying a Node.js version: https://render.com/docs/node-version
+2026-12-21T15:20:40.275078623Z ==> Using Bun version 1.4.5 (default)
+2026-12-21T15:20:40.275083467Z ==> Docs on specifying a Bun version: https://render.com/docs/bun-version
+2026-12-21T15:20:40.289336511Z ==> Running build command 'npm install --include=dev && npm run build'...
+2026-12-21T15:20:50.996518696Z npm error code ERESOLVE
+2026-12-21T15:20:50.996637092Z npm error ERESOLVE could not resolve
+2026-12-21T15:20:50.996668456Z npm error
+2026-12-21T15:20:50.998154756Z npm error Found: esbuild@0.25.12
+2026-12-21T15:20:50.998159349Z npm error node_modules/esbuild
+2026-12-21T15:20:50.998161201Z npm error   dev esbuild@"^0.25.0" from the root project
+2026-12-21T15:20:50.998162703Z npm error
+2026-12-21T15:20:50.998165048Z npm error Could not resolve dependency:
+2026-12-21T15:20:50.998166828Z npm error peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.5
+2026-12-21T15:20:50.998168273Z npm error node_modules/vite
+2026-12-21T15:20:50.998169824Z npm error   vite@"^8.3.0" from the root project
+2026-12-21T15:20:50.998171251Z npm error   peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+2026-12-21T15:20:50.998172696Z npm error   node_modules/@tailwindcss/vite
+2026-12-21T15:20:50.998174388Z npm error     @tailwindcss/vite@"^4.3.3" from the root project
+2026-12-21T15:20:50.998175833Z npm error   1 more (@vitejs/plugin-react)
+2026-12-21T15:20:50.998177079Z npm error
+2026-12-21T15:20:50.998178472Z npm error Conflicting peer dependency: esbuild@0.28.2
+2026-12-21T15:20:50.998179743Z npm error node_modules/tsx/node_modules/esbuild
+2026-12-21T15:20:50.998181122Z npm error   peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.5
+2026-12-21T15:20:50.998182461Z npm error   node_modules/vite
+2026-12-21T15:20:50.998183802Z npm error     vite@"^8.3.0" from the root project
+2026-12-21T15:20:50.998185048Z npm error     peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+2026-12-21T15:20:50.998186561Z npm error     node_modules/@tailwindcss/vite
+2026-12-21T15:20:50.998187902Z npm error       @tailwindcss/vite@"^4.3.3" from the root project
+2026-12-21T15:20:50.998189274Z npm error     1 more (@vitejs/plugin-react)
+2026-12-21T15:20:50.998190542Z npm error
+2026-12-21T15:20:50.998192367Z npm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.
+2026-12-21T15:20:50.998257039Z npm error
+2026-12-21T15:20:50.998272155Z npm error
+2026-12-21T15:20:50.998274496Z npm error For a full report see:
+2026-12-21T15:20:50.998276343Z npm error /opt/render/.cache/_logs/2026-12-21T15_20_40_363Z-eresolve-report.txt
+2026-12-21T15:20:51.000192109Z npm error A complete log of this run can be found in: /opt/render/.cache/_logs/2026-12-21T15_20_40_363Z-debug-0.log
+2026-12-21T15:20:51.074867157Z ==> Build failed 😞
+2026-12-21T15:20:51.074879617Z ==> Common ways to troubleshoot your deploy: https://render.com/docs/troubleshooting-deploys
